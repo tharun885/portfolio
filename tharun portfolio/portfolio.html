@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en" class="h-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | AI &amp; ML Graduate</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #818cf8 0%, #a78bfa 100%);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #818cf8 0%, #c4b5fd 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .nav-blur {
+            backdrop-filter: blur(10px);
+            background: rgba(15, 23, 42, 0.95);
+        }
+        
+        .skill-tag {
+            transition: all 0.3s ease;
+        }
+        
+        .skill-tag:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(129, 140, 248, 0.4);
+        }
+        
+        .project-card {
+            transition: all 0.3s ease;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .btn-primary {
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(129, 140, 248, 0.5);
+        }
+        
+        .section-appear {
+            animation: fadeInUp 0.6s ease-out;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #312e81 100%);
+        }
+    </style>
+</head>
+<body class="h-full">
+  <div class="w-full h-full overflow-auto" style="font-family: 'Space Grotesk', sans-serif;">
+   <!-- NAVBAR -->
+   <header class="fixed top-0 left-0 right-0 z-50 nav-blur border-b border-gray-700">
+    <nav class="max-w-7xl mx-auto px-6 py-4">
+     <div class="flex items-center justify-between">
+      <h2 class="text-2xl font-bold gradient-text">Portfolio</h2>
+      <ul class="flex gap-8">
+       <li><a href="#home" class="text-gray-300 hover:text-indigo-400 font-medium transition">Home</a></li>
+       <li><a href="#objective" class="text-gray-300 hover:text-indigo-400 font-medium transition">Objective</a></li>
+       <li><a href="#skills" class="text-gray-300 hover:text-indigo-400 font-medium transition">Skills</a></li>
+       <li><a href="#projects" class="text-gray-300 hover:text-indigo-400 font-medium transition">Projects</a></li>
+       <li><a href="#education" class="text-gray-300 hover:text-indigo-400 font-medium transition">Education</a></li>
+       <li><a href="#contact" class="text-gray-300 hover:text-indigo-400 font-medium transition">Contact</a></li>
+      </ul>
+     </div>
+    </nav>
+   </header>
+
+   <!-- HERO SECTION -->
+   <section id="home" class="hero-gradient text-white pt-32 pb-24 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+     <h1 class="text-6xl font-bold mb-4">THARUN KUMAR PUJARI</h1>
+     <h3 class="text-2xl font-medium mb-4 text-indigo-300">AI &amp; Machine Learning Graduate | Data Analytics &amp; Power BI</h3>
+     <p class="text-xl text-gray-300 mb-8">Turning data into actionable insights</p>
+     <div class="flex gap-4 justify-center">
+      <a href="#projects" class="btn-primary px-8 py-3 bg-indigo-600 text-white rounded-full font-semibold hover:bg-indigo-700">View Projects</a>
+      <a href="#contact" class="btn-primary px-8 py-3 bg-indigo-600 text-white rounded-full font-semibold hover:bg-indigo-700">Contact Me</a>
+     </div>
+    </div>
+   </section>
+
+   <!-- CAREER OBJECTIVE -->
+   <section id="objective" class="py-20 px-6 bg-slate-900">
+    <div class="max-w-4xl mx-auto section-appear">
+     <h2 class="text-4xl font-bold text-center mb-8 gradient-text">Career Objective</h2>
+     <p class="text-lg text-gray-300 leading-relaxed text-center">Detail-oriented graduate with a Bachelor's degree in Artificial Intelligence and Machine Learning, seeking an entry-level Data Scientist / Data Analyst role. Passionate about applying data analysis, machine learning, and visualization techniques to solve real-world business problems and support data-driven decision-making.</p>
+    </div>
+   </section>
+
+   <!-- SKILLS -->
+   <section id="skills" class="py-20 px-6 bg-slate-800">
+    <div class="max-w-5xl mx-auto section-appear">
+     <h2 class="text-4xl font-bold text-center mb-12 gradient-text">Technical Skills</h2>
+     <div class="flex flex-wrap gap-4 justify-center">
+      <span class="skill-tag px-6 py-3 bg-indigo-900 text-indigo-300 rounded-full font-medium">Python</span>
+      <span class="skill-tag px-6 py-3 bg-indigo-900 text-indigo-300 rounded-full font-medium">MySQL</span>
+      <span class="skill-tag px-6 py-3 bg-indigo-900 text-indigo-300 rounded-full font-medium">Power BI</span>
+      <span class="skill-tag px-6 py-3 bg-indigo-900 text-indigo-300 rounded-full font-medium">Machine Learning (Supervised &amp; Unsupervised)</span>
+      <span class="skill-tag px-6 py-3 bg-indigo-900 text-indigo-300 rounded-full font-medium">Deep Learning (Neural Networks – basics)</span>
+     </div>
+    </div>
+   </section>
+
+   <!-- PROJECTS -->
+   <section id="projects" class="py-20 px-6 bg-slate-900">
+    <div class="max-w-5xl mx-auto section-appear">
+     <h2 class="text-4xl font-bold text-center mb-12 gradient-text">Projects</h2>
+     
+     <div class="project-card bg-slate-800 rounded-2xl p-8 mb-6 border border-gray-700">
+      <h3 class="text-2xl font-bold mb-4 text-gray-100">Power BI Sales Dashboard – Amazon Sales Analysis</h3>
+      <ul class="space-y-2 text-gray-300">
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Built an interactive Power BI dashboard analyzing Amazon sales data</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Tracked revenue, profit, order volume, and regional performance</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Used Power Query for data cleaning and DAX for calculations</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Identified sales trends, growth opportunities, and insights</span></li>
+      </ul>
+     </div>
+
+     <div class="project-card bg-slate-800 rounded-2xl p-8 mb-6 border border-gray-700">
+      <h3 class="text-2xl font-bold mb-4 text-gray-100">Deep Learning for Medical Image Segmentation</h3>
+      <ul class="space-y-2 text-gray-300">
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Developed and implemented a U-Net model using Keras and TensorFlow for biomedical image segmentation</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Handled limited grayscale data with data augmentation to achieve precise pixel-wise segmentation results</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Automated the end-to-end pipeline for efficient processing and model deployment</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Reviewed recent advances in deep learning models (2020-2025) including UNet++, TransUNet, and Swin-UNet</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Compiled comprehensive review paper addressing key challenges and state-of-the-art approaches in medical image segmentation</span></li>
+      </ul>
+     </div>
+
+     <div class="project-card bg-slate-800 rounded-2xl p-8 mb-6 border border-gray-700">
+      <h3 class="text-2xl font-bold mb-4 text-gray-100">Amazon Sales Analysis with Product Recommendation Model</h3>
+      <ul class="space-y-2 text-gray-300">
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>End-to-end Power BI sales analytics dashboard</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Visualized revenue trends, top-selling categories, customer behavior</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Implemented Collaborative Filtering &amp; Content-Based Filtering</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Used Python for preprocessing and model training</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Integrated ML outputs into Power BI using Python scripting</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Improved cross-selling and up-selling insights</span></li>
+      </ul>
+     </div>
+
+     <div class="project-card bg-slate-800 rounded-2xl p-8 mb-6 border border-gray-700">
+      <h3 class="text-2xl font-bold mb-4 text-gray-100">Self-Supervised Representation Learning for Tabular Data</h3>
+      <ul class="space-y-2 text-gray-300">
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Developed a self-supervised learning framework for tabular data using Masked Feature Modeling</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Implemented FT-Transformer encoder and Denoising Autoencoder for feature interactions</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Fine-tuned pretrained representations achieving better generalization than Logistic Regression, Random Forest, XGBoost, and supervised MLPs</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Conducted systematic comparisons with ablation studies and attention-based feature analysis</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Evaluated performance using AUC-ROC and F1-score, demonstrating faster convergence under limited-label scenarios</span></li>
+      </ul>
+     </div>
+
+     <div class="project-card bg-slate-800 rounded-2xl p-8 border border-gray-700">
+      <h3 class="text-2xl font-bold mb-4 text-gray-100">Retrieval-Augmented Resume-Job Matching Engine</h3>
+      <ul class="space-y-2 text-gray-300">
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Built semantic resume-job matching system using Sentence-BERT (SBERT) embeddings</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Implemented hybrid retrieval approach combining TF-IDF keyword matching with dense vector similarity</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Designed multi-factor ranking pipeline with semantic similarity, skill overlap, and experience weighting</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Evaluated ranking quality using NDCG and MRR metrics with comprehensive error analysis</span></li>
+       <li class="flex items-start"><span class="text-indigo-400 mr-2">▸</span> <span>Added explainability by highlighting matched skills and relevance scores</span></li>
+      </ul>
+     </div>
+    </div>
+   </section>
+
+   <!-- EDUCATION -->
+   <section id="education" class="py-20 px-6 bg-slate-800">
+    <div class="max-w-4xl mx-auto text-center section-appear">
+     <h2 class="text-4xl font-bold mb-8 gradient-text">Education</h2>
+     <div class="bg-slate-700 rounded-2xl p-8 border-2 border-indigo-800">
+      <p class="text-xl font-semibold text-gray-100">Bachelor's Degree in Artificial Intelligence and Machine Learning</p>
+     </div>
+    </div>
+   </section>
+
+   <!-- CONTACT -->
+   <section id="contact" class="py-20 px-6 bg-slate-900">
+    <div class="max-w-4xl mx-auto text-center section-appear">
+     <h2 class="text-4xl font-bold mb-12 gradient-text">Contact</h2>
+     <div class="space-y-4">
+      <p class="text-lg text-gray-300"><span class="font-semibold">Email:</span> <a href="mailto:tharunkumarpujari.110@gmail.com" class="text-indigo-400 hover:underline">tharunkumarpujari.110@gmail.com</a></p>
+      <p class="text-lg text-gray-300"><span class="font-semibold">LinkedIn:</span> <a href="https://www.linkedin.com/in/pujari-tharun-kumar-3a67122a3/" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:underline">linkedin.com/in/pujari-tharun-kumar-3a67122a3</a></p>
+      <p class="text-lg text-gray-300"><span class="font-semibold">GitHub:</span> <a href="https://github.com/tharun885" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:underline">github.com/tharun885</a></p>
+     </div>
+    </div>
+   </section>
+
+   <!-- FOOTER -->
+   <footer class="gradient-bg text-white py-6 text-center">
+    <p>© 2026 THARUN KUMAR PUJARI</p>
+   </footer>
+  </div>
+</body>
+</html>
